@@ -1,0 +1,12 @@
+{
+  "name": "@v7-bot/feed-handler",
+  "version": "1.0.0",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "node init && node src/app.js"
+  },
+  "dependencies": {
+    "@v7-bot/common": "*",
+    "ws": "^8.16.0"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "name": "@v7-bot/common",
+  "version": "1.0.0",
+  "main": "src/redis.js",
+  "dependencies": {
+    "ioredis": "^5.3.2"
+  }
+}
